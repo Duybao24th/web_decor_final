@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Long An Decor - Luxury Interior</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="style.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        ocean: { 50: '#f0f7f9', 100: '#e0eff3', 200: '#bfe0e7', 300: '#8fc7d5', 400: '#58a5bc', 500: '#3c89a1', 600: '#347087', 700: '#2f5d70', 800: '#2b4d5d', 900: '#27424f' },
+                        sage: { 50: '#f6f7f6', 100: '#e3e7e3', 200: '#c7cfc7', 300: '#a3aea3', 400: '#7a897a', 500: '#5e6d5e', 600: '#4a564a', 700: '#3d473d', 800: '#343c34', 900: '#2d332d' },
+                        highlight: '#FAF9F6'
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        serif: ['Playfair Display', 'serif']
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-sage-50 text-ocean-900 font-sans min-h-screen">
+    
+    <!-- Navbar -->
+    <nav class="sticky top-0 z-50 bg-white/80 backdrop-blur-md px-6 py-4 flex items-center justify-between border-b border-sage-200">
+        <h1 class="text-2xl font-serif font-bold italic text-ocean-600 cursor-pointer">
+            Long An <span class="text-sage-400">Decor</span>
+        </h1>
+        <div class="hidden md:flex gap-8 text-xs font-bold uppercase tracking-widest text-ocean-900/60">
+            <a href="#" class="text-ocean-600 border-b-2 border-ocean-600">Trang chủ</a>
+            <a href="#" class="hover:text-ocean-600 transition-colors">Sản phẩm</a>
+            <a href="#" id="admin-link" class="hover:text-ocean-600 transition-colors hidden">Quản trị</a>
+        </div>
+        <div class="flex items-center gap-4">
+            <button id="login-btn" class="px-5 py-2.5 bg-ocean-100 text-ocean-600 rounded-full font-bold text-[10px] uppercase tracking-widest hover:bg-ocean-600 hover:text-white transition-all border border-ocean-200">
+                Đăng nhập
+            </button>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main id="app-content" class="max-w-7xl mx-auto px-6 py-12 text-center">
+        <h2 class="text-5xl font-serif italic mb-8 text-ocean-600">Luxury Space</h2>
+        <p class="text-ocean-900/40 text-sm font-light uppercase tracking-widest mb-12">Đang tải dữ liệu...</p>
+        <div id="product-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+            <!-- Products will be injected here via app.js -->
+        </div>
+    </main>
+
+    <footer class="mt-20 py-12 border-t border-sage-200 text-center">
+        <p class="text-[10px] text-sage-400 uppercase tracking-[0.2em]">&copy; 2026 Long An Decor. Tinh hoa nội thất Việt.</p>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+</html>
