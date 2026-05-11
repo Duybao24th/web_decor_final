@@ -18,7 +18,7 @@ const INITIAL_PRODUCTS = [
     { id: '15', name: 'Kệ sách bậc thang', price: 1250000, description: 'Kệ gỗ thông tự nhiên đa năng.', category: 'Bàn làm việc', image: 'https://images.unsplash.com/photo-1594620302200-9a762244a156?auto=format&fit=crop&q=80&w=800' },
     { id: '16', name: 'Chậu cây Lưỡi hổ', price: 250000, description: 'Cây cảnh lọc không khí cực tốt.', category: 'Cây cảnh mini', image: 'https://giadinhnongdan.com/img/cay-luoi-ho-de-ban-4.jpg' },
     { id: '17', name: 'Khung lưới sắt Decor', price: 120000, description: 'Dùng để treo ảnh polaroid và ghi chú.', category: 'Tường', image: 'https://cf.shopee.vn/file/486f93a477401637032fb6a584976017' },
-    { id: '18', name: 'Máy khuếch tán tinh dầu', price: 580000, description: 'Phun sương siêu âm kê hợp đèn LED đổi màu.', category: 'Phòng ngủ', image: 'https://images.unsplash.com/photo-1602928290749-84608c6a7105?auto=format&fit=crop&q=80&w=800' },
+    { id: '18', name: 'Máy khuếch tán tinh dầu', price: 580000, description: 'Phun sương siêu âm kê hợp đèn LED đổi màu.', category: 'Phòng ngủ', image: 'https://scentstorevn.com/wp-content/uploads/2024/01/quality_restoration_20240909142807867-510x510.jpg' },
     { id: '19', name: 'Lọ hoa lụa cao cấp', price: 350000, description: 'Hoa lụa trang trí, bền đẹp theo thời gian.', category: 'Phòng khách', image: 'https://hoaluahh.com/wp-content/uploads/2021/08/SD87.jpg' },
     { id: '20', name: 'Lịch để bàn kèm giấy note', price: 120000, description: 'Thiết kế tiện lợi, vừa là lịch vừa ghi chú công việc.', category: 'Bàn làm việc', image: 'https://quatanggams.com/wp-content/uploads/2023/06/In-lich-de-ban-kem-giay-note.jpg' }
 ];
